@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Line A updated on master" 
+=======
+"Line A from feature/a" 
+>>>>>>> feature/a
